@@ -5,26 +5,26 @@ In this project we will create one web application endpoint like uber , that wil
 step 1.1: create a new eventhubs namespace in azure portal as : Uber-Abhi-Events
 make pricing : standard
 
- step 1.2 : now create Event hubs
- (this event hub will allow to receive the events from producer like uber api endpoint here and will store the event for 24 hours. In order to do that producer needs to be validated through authorization policies)
- 
-  event name : ubertopic
-  retention period: 24 hours (after 24 hours , the event will be deleted)
-  partition : 1 
+step 1.2 : now create Event hubs
+(this event hub will allow to receive the events from producer like uber api endpoint here and will store the event for 24 hours. In order to do that producer needs to be validated through authorization policies)
 
-  Step 1.3: Access Policies 
+event name : ubertopic
+retention period: 24 hours (after 24 hours , the event will be deleted)
+partition : 1
 
-  Policies are required to  authenticate sending  events coming from Procucer --> event hubs (send Policy)
-  Policies are required to  authenticate  reading events coming from event hubs  --> subscriber(Listen Policy). in our case here the subscriber is databricks. 
+Step 1.3: Access Policies
 
-  step 1.4 : install uv in vscode using command : pip install uv
-  once installed initialize using command : uv init 
+Policies are required to authenticate sending events coming from Procucer --> event hubs (send Policy)
+Policies are required to authenticate reading events coming from event hubs --> subscriber(Listen Policy). in our case here the subscriber is databricks.
 
- then clone the git repo : git clone https://github.com/anshlambagit/Uber_Data_Engineer_Project.git
+step 1.4 : install uv in vscode using command : pip install uv
+once installed initialize using command : uv init
 
- then open the git repo as root folder
+then clone the git repo : git clone https://github.com/anshlambagit/Uber_Data_Engineer_Project.git
 
- step 1.5: create a vitual environment inside the repo
- python -m venv .venv
+then open the git repo as root folder
 
- once done activate it : .venv/scripts/activate
+step 1.5: create a vitual environment inside the repo
+python -m venv .venv
+
+once done activate it : .venv/scripts/activate
